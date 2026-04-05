@@ -1,2 +1,3 @@
 # AD-NCCT
 Joint Generative-Classification Deep Learning for Aortic Dissection Detection on Non-Contrast CT
+Aortic dissection (AD) is a life-threatening cardiovascular emergency. Non-contrast-enhanced CT (NCCT) could provide timely AD detection with fewer contraindications than CT angiography (CTA). Although advanced deep learning algorithms have shown promise in detecting AD from NCCT scans, they typically lack clinically interpretable visual evidence, such as CTA-like images, to support initial treatment decision-making. Therefore, we propose an efficient, fully automated generative-classification joint deep learning model that enables accurate detection of AD directly from NCCT scans while simultaneously generating synthetic CTA images to enhance interpretability. 
